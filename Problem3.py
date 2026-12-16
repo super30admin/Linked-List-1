@@ -1,5 +1,5 @@
 # Time Complexity : O(n)
-# Space Complexity : O(h)
+# Space Complexity : O(1)
 # Did this code successfully run on Leetcode : Yes
 # Any problem you faced while coding this : No
 #Approach: 1. Use a slow and fast pointer, during the first fast move the fast pointer twice as fast as slow.
